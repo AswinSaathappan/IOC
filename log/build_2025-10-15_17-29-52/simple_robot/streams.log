@@ -1,0 +1,30 @@
+[0.043s] Invoking command in '/home/aswin/ros2_urdf_ws/build/simple_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aswin/ros2_urdf_ws/src/simple_robot -DCMAKE_INSTALL_PREFIX=/home/aswin/ros2_urdf_ws/install/simple_robot
+[0.073s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.286s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.479s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.487s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.496s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.507s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.560s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.562s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.856s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.096s] -- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+[2.596s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[2.596s]   By not providing "Findjoint_state_publisher.cmake" in CMAKE_MODULE_PATH
+[2.596s]   this project has asked CMake to find a package configuration file provided
+[2.596s]   by "joint_state_publisher", but CMake did not find one.
+[2.596s] 
+[2.596s]   Could not find a package configuration file provided by
+[2.596s]   "joint_state_publisher" with any of the following names:
+[2.596s] 
+[2.596s]     joint_state_publisherConfig.cmake
+[2.596s]     joint_state_publisher-config.cmake
+[2.597s] 
+[2.597s]   Add the installation prefix of "joint_state_publisher" to CMAKE_PREFIX_PATH
+[2.597s]   or set "joint_state_publisher_DIR" to a directory containing one of the
+[2.597s]   above files.  If "joint_state_publisher" provides a separate development
+[2.597s]   package or SDK, be sure it has been installed.
+[2.597s] 
+[2.597s] [0m
+[2.597s] -- Configuring incomplete, errors occurred!
+[2.610s] Invoked command in '/home/aswin/ros2_urdf_ws/build/simple_robot' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aswin/ros2_urdf_ws/src/simple_robot -DCMAKE_INSTALL_PREFIX=/home/aswin/ros2_urdf_ws/install/simple_robot

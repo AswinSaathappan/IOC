@@ -1,0 +1,45 @@
+[0.017s] Invoking command in '/home/aswin/ros2_urdf_ws/build/simple_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aswin/ros2_urdf_ws/src/simple_robot -DCMAKE_INSTALL_PREFIX=/home/aswin/ros2_urdf_ws/install/simple_robot
+[0.683s] -- The C compiler identification is GNU 13.3.0
+[1.814s] -- The CXX compiler identification is GNU 13.3.0
+[2.594s] -- Detecting C compiler ABI info
+[2.892s] -- Detecting C compiler ABI info - done
+[2.902s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.922s] -- Detecting C compile features
+[2.923s] -- Detecting C compile features - done
+[3.078s] -- Detecting CXX compiler ABI info
+[3.372s] -- Detecting CXX compiler ABI info - done
+[3.379s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.380s] -- Detecting CXX compile features
+[3.380s] -- Detecting CXX compile features - done
+[3.404s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.535s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.686s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[4.277s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.301s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.335s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.369s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.512s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.517s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.596s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[5.065s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[5.205s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.480s] -- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+[8.148s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[8.149s]   By not providing "Findjoint_state_publisher_gui.cmake" in CMAKE_MODULE_PATH
+[8.149s]   this project has asked CMake to find a package configuration file provided
+[8.149s]   by "joint_state_publisher_gui", but CMake did not find one.
+[8.149s] 
+[8.149s]   Could not find a package configuration file provided by
+[8.149s]   "joint_state_publisher_gui" with any of the following names:
+[8.149s] 
+[8.149s]     joint_state_publisher_guiConfig.cmake
+[8.149s]     joint_state_publisher_gui-config.cmake
+[8.149s] 
+[8.149s]   Add the installation prefix of "joint_state_publisher_gui" to
+[8.149s]   CMAKE_PREFIX_PATH or set "joint_state_publisher_gui_DIR" to a directory
+[8.150s]   containing one of the above files.  If "joint_state_publisher_gui" provides
+[8.150s]   a separate development package or SDK, be sure it has been installed.
+[8.150s] 
+[8.150s] [0m
+[8.150s] -- Configuring incomplete, errors occurred!
+[8.161s] Invoked command in '/home/aswin/ros2_urdf_ws/build/simple_robot' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aswin/ros2_urdf_ws/src/simple_robot -DCMAKE_INSTALL_PREFIX=/home/aswin/ros2_urdf_ws/install/simple_robot
